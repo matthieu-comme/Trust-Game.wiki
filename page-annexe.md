@@ -1,0 +1,1 @@
+Page sur laquelle j'ajoute des éléments sur risk_aversion
